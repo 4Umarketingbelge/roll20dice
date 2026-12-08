@@ -1,0 +1,24 @@
+{
+  "number": "RE-2026-118",
+  "issue_date": "2026-12-08",
+  "due_date": "2026-12-22",
+  "currency": "EUR",
+  "buyer_reference": "04011000-12345-34",
+  "seller": {
+    "name": "Muster Software GmbH",
+    "vat_id": "DE136695976",
+    "endpoint": {"scheme": "EM", "id": "rechnung@muster.example"},
+    "address": {"street": "Hauptstr. 5", "city": "Berlin", "postal_code": "10115", "country": "DE"},
+    "contact": {"name": "Max Muster", "phone": "+49 30 1234567", "email": "rechnung@muster.example"}
+  },
+  "buyer": {
+    "name": "Stadtverwaltung Beispielstadt",
+    "endpoint": {"scheme": "0204", "id": "04011000-12345-34"},
+    "address": {"street": "Rathausplatz 1", "city": "Beispielstadt", "postal_code": "12345", "country": "DE"}
+  },
+  "lines": [
+    {"name": "Software licence", "quantity": 3, "unit_price": 199.99, "vat_category": "S", "vat_rate": 19},
+    {"name": "Fachbuch", "quantity": 2, "unit_price": 49.90, "vat_category": "S", "vat_rate": 7}
+  ],
+  "payment": {"means_code": "58", "iban": "DE89370400440532013000", "terms": "Zahlbar innerhalb 14 Tagen"}
+}

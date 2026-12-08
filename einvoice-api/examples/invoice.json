@@ -1,0 +1,28 @@
+{
+  "number": "INV-2026-0042",
+  "issue_date": "2026-12-08",
+  "due_date": "2027-01-07",
+  "currency": "EUR",
+  "buyer_reference": "PO-7781",
+  "note": "Thank you for your business.",
+  "seller": {
+    "name": "Pixel Studio SRL",
+    "vat_id": "BE0123456749",
+    "legal_id": "0123456749",
+    "legal_id_scheme": "0208",
+    "endpoint": {"scheme": "0208", "id": "0123456749"},
+    "address": {"street": "Rue de la Loi 16", "city": "Brussels", "postal_code": "1000", "country": "BE"},
+    "contact": {"name": "Anna Peeters", "phone": "+32 2 555 01 01", "email": "billing@pixel.example"}
+  },
+  "buyer": {
+    "name": "Nordic Retail AB",
+    "vat_id": "SE556188840401",
+    "endpoint": {"scheme": "0007", "id": "5561888404"},
+    "address": {"street": "Storgatan 1", "city": "Stockholm", "postal_code": "111 22", "country": "SE"}
+  },
+  "lines": [
+    {"name": "Website redesign", "quantity": 40, "unit_code": "HUR", "unit_price": 85, "vat_category": "AE", "vat_rate": 0},
+    {"name": "Hosting, 12 months", "quantity": 1, "unit_price": 240, "vat_category": "AE", "vat_rate": 0}
+  ],
+  "payment": {"means_code": "58", "iban": "BE68539007547034", "bic": "GEBABEBB", "reference": "+++090/9337/55493+++", "terms": "30 days net"}
+}

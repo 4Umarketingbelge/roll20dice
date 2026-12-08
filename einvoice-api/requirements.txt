@@ -1,0 +1,4 @@
+lxml>=5.0
+saxonche>=12.5
+fastapi>=0.110
+uvicorn>=0.29

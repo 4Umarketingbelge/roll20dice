@@ -1,0 +1,16 @@
+[project]
+name = "einvoice"
+version = "0.1.0"
+description = "JSON in, compliant e-invoice out: Peppol BIS 3, XRechnung, Factur-X/ZUGFeRD, EN 16931 — checked against the official rules."
+requires-python = ">=3.10"
+dependencies = ["lxml>=5.0", "saxonche>=12.5", "fastapi>=0.110", "uvicorn>=0.29"]
+
+[project.scripts]
+einvoice = "einvoice.__main__:main"
+
+[tool.setuptools]
+packages = ["einvoice"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests", "."]
